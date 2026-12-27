@@ -1,0 +1,34 @@
+2026-12-27 20:16:25,851 - INFO - 1788499980509-304c1255-08_investor_transactions (3).csv processed: 32778 rows, 0 duplicates removed
+2026-12-27 20:16:25,860 - INFO - 1788499982117-e3d6ab98-09_portfolio_holdings.csv processed: 322 rows, 0 duplicates removed
+2026-12-27 20:16:25,878 - INFO - 1788499982615-f9647ab2-10_benchmark_indices.csv processed: 8050 rows, 0 duplicates removed
+2026-12-27 20:16:25,887 - INFO - 1788499983024-b042c300-01_fund_master.csv processed: 40 rows, 0 duplicates removed
+2026-12-27 20:16:25,966 - INFO - 1788499983331-4389156d-02_nav_history.csv processed: 46000 rows, 0 duplicates removed
+2026-12-27 20:16:25,975 - INFO - 1788499984134-b0cbf625-03_aum_by_fund_house.csv processed: 90 rows, 0 duplicates removed
+2026-12-27 20:16:25,978 - INFO - 1788499984405-d702a6c6-04_monthly_sip_inflows.csv processed: 48 rows, 0 duplicates removed
+2026-12-27 20:16:25,981 - INFO - 1788499984721-4b860901-05_category_inflows.csv processed: 144 rows, 0 duplicates removed
+2026-12-27 20:16:25,984 - INFO - 1788499985036-da4a0c4a-06_industry_folio_count.csv processed: 21 rows, 0 duplicates removed
+2026-12-27 20:16:25,988 - INFO - 1788499985420-bb134abf-07_scheme_performance.csv processed: 40 rows, 0 duplicates removed
+2026-12-27 20:16:25,998 - INFO - Axis_Bluechip_NAV.csv processed: 3705 rows, 0 duplicates removed
+2026-12-27 20:16:26,005 - INFO - HDFC_Top100_Direct_NAV.csv processed: 3233 rows, 0 duplicates removed
+2026-12-27 20:16:26,014 - INFO - HDFC_Top_100_Direct_NAV.csv processed: 3233 rows, 0 duplicates removed
+2026-12-27 20:16:26,021 - INFO - ICICI_Bluechip_NAV.csv processed: 3448 rows, 0 duplicates removed
+2026-12-27 20:16:26,030 - INFO - Kotak_Bluechip_NAV.csv processed: 3442 rows, 0 duplicates removed
+2026-12-27 20:16:26,040 - INFO - Nippon_Large_Cap_NAV.csv processed: 3439 rows, 0 duplicates removed
+2026-12-27 20:16:26,049 - INFO - SBI_Bluechip_NAV.csv processed: 3376 rows, 0 duplicates removed
+2026-12-27 20:20:29,428 - INFO - 1788499980509-304c1255-08_investor_transactions (3).csv processed: 32778 rows, 0 duplicates removed
+2026-12-27 20:20:29,434 - INFO - 1788499982117-e3d6ab98-09_portfolio_holdings.csv processed: 322 rows, 0 duplicates removed
+2026-12-27 20:20:29,451 - INFO - 1788499982615-f9647ab2-10_benchmark_indices.csv processed: 8050 rows, 0 duplicates removed
+2026-12-27 20:20:29,457 - INFO - 1788499983024-b042c300-01_fund_master.csv processed: 40 rows, 0 duplicates removed
+2026-12-27 20:20:29,521 - INFO - 1788499983331-4389156d-02_nav_history.csv processed: 46000 rows, 0 duplicates removed
+2026-12-27 20:20:29,526 - INFO - 1788499984134-b0cbf625-03_aum_by_fund_house.csv processed: 90 rows, 0 duplicates removed
+2026-12-27 20:20:29,529 - INFO - 1788499984405-d702a6c6-04_monthly_sip_inflows.csv processed: 48 rows, 0 duplicates removed
+2026-12-27 20:20:29,532 - INFO - 1788499984721-4b860901-05_category_inflows.csv processed: 144 rows, 0 duplicates removed
+2026-12-27 20:20:29,534 - INFO - 1788499985036-da4a0c4a-06_industry_folio_count.csv processed: 21 rows, 0 duplicates removed
+2026-12-27 20:20:29,539 - INFO - 1788499985420-bb134abf-07_scheme_performance.csv processed: 40 rows, 0 duplicates removed
+2026-12-27 20:20:29,547 - INFO - Axis_Bluechip_NAV.csv processed: 3705 rows, 0 duplicates removed
+2026-12-27 20:20:29,554 - INFO - HDFC_Top100_Direct_NAV.csv processed: 3233 rows, 0 duplicates removed
+2026-12-27 20:20:29,567 - INFO - HDFC_Top_100_Direct_NAV.csv processed: 3233 rows, 0 duplicates removed
+2026-12-27 20:20:29,575 - INFO - ICICI_Bluechip_NAV.csv processed: 3448 rows, 0 duplicates removed
+2026-12-27 20:20:29,583 - INFO - Kotak_Bluechip_NAV.csv processed: 3442 rows, 0 duplicates removed
+2026-12-27 20:20:29,589 - INFO - Nippon_Large_Cap_NAV.csv processed: 3439 rows, 0 duplicates removed
+2026-12-27 20:20:29,596 - INFO - SBI_Bluechip_NAV.csv processed: 3376 rows, 0 duplicates removed
